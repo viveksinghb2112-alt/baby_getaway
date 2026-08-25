@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #08111c;
+  --bg-2: #0e1a2b;
+  --card: #132238;
+  --line: #24364f;
+  --text: #e8eef7;
+  --muted: #93a4bb;
+  --gold: #e2b657;
+  --teal: #3ecfbf;
+  --danger: #f07167;
+  --ok: #7dcf83;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #16324f 0%, transparent 55%),
+    radial-gradient(900px 500px at 110% 0%, #2a2410 0%, transparent 40%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+a { color: inherit; }
+
+input, select, textarea {
+  background: #0b1726;
+  border: 1px solid var(--line);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 0.6rem 0.75rem;
+  width: 100%;
+}
+
+button, .btn {
+  cursor: pointer;
+}
+
+.card {
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}

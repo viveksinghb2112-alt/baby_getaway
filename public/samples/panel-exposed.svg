@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <rect width="800" height="480" fill="#1a2330"/>
+  <rect x="80" y="40" width="640" height="400" rx="8" fill="#2b3545" stroke="#d4af5a" stroke-width="6"/>
+  <text x="110" y="80" fill="#d4af5a" font-family="sans-serif" font-size="22">LV PANEL  INCOMER</text>
+  <rect x="120" y="110" width="220" height="280" fill="#111820" stroke="#8aa0b8"/>
+  <rect x="370" y="110" width="310" height="280" fill="#111820" stroke="#8aa0b8"/>
+  <path d="M160 180 h140" stroke="#c9a227" stroke-width="8"/>
+  <path d="M300 180 L430 250" stroke="#ef4444" stroke-width="6"/>
+  <circle cx="430" cy="250" r="10" fill="#fca5a5"/>
+  <text x="390" y="290" fill="#fca5a5" font-family="sans-serif" font-size="16">Exposed conductor</text>
+  <text x="400" y="160" fill="#8aa0b8" font-family="sans-serif" font-size="14">Circuit breakers</text>
+</svg>
